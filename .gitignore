@@ -1,0 +1,21 @@
+# Local drafts, exports and engine caches
+/build/
+/dist/
+/renders/
+/concepts/
+/*.html
+/*.cmd
+/*.zip
+*.blend*
+*.log
+.godot/
+__pycache__/
+*.pyc
+/godot/models/Office*
+/godot/export_credentials.cfg
+.env*
+*.pfx
+*.key
+*.pem
+.DS_Store
+Thumbs.db
